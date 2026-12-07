@@ -1,0 +1,3 @@
+/Users/mikita/Documents/Embedded/С tasks/bit_simulator/build/CMakeFiles/bit_sim.dir
+/Users/mikita/Documents/Embedded/С tasks/bit_simulator/build/CMakeFiles/edit_cache.dir
+/Users/mikita/Documents/Embedded/С tasks/bit_simulator/build/CMakeFiles/rebuild_cache.dir
