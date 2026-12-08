@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.23)
+
+project(Finite_State_Machine)
+
+add_executable(FSM)
+target_sources(FSM PRIVATE src/main.c)

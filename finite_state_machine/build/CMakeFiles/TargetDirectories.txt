@@ -1,0 +1,3 @@
+/Users/mikita/Documents/Embedded/С tasks/finite_state_machine/build/CMakeFiles/FSM.dir
+/Users/mikita/Documents/Embedded/С tasks/finite_state_machine/build/CMakeFiles/edit_cache.dir
+/Users/mikita/Documents/Embedded/С tasks/finite_state_machine/build/CMakeFiles/rebuild_cache.dir
