@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.23)
+
+project(custom_functions)
+
+add_executable(custom_funcs)
+
+target_sources(custom_funcs PRIVATE src/main.c)

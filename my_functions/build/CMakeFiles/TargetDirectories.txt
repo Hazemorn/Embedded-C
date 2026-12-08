@@ -1,0 +1,3 @@
+/Users/mikita/Documents/Embedded/С tasks/my_functions/build/CMakeFiles/custom_funcs.dir
+/Users/mikita/Documents/Embedded/С tasks/my_functions/build/CMakeFiles/edit_cache.dir
+/Users/mikita/Documents/Embedded/С tasks/my_functions/build/CMakeFiles/rebuild_cache.dir
