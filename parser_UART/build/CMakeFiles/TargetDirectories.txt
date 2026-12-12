@@ -1,0 +1,3 @@
+/Users/mikita/Documents/Embedded/С tasks/parser_UART/build/CMakeFiles/parser_UART.dir
+/Users/mikita/Documents/Embedded/С tasks/parser_UART/build/CMakeFiles/edit_cache.dir
+/Users/mikita/Documents/Embedded/С tasks/parser_UART/build/CMakeFiles/rebuild_cache.dir
