@@ -1,7 +1,9 @@
 cmake_minimum_required(VERSION 3.23)
 
 project(ring_bufferFIFO)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
 
 add_executable(buffer)
-
 target_sources(buffer PRIVATE src/main.c)
+target_compile_options(buffer PRIVATE -Wall -Wextra -Wpedantic)
