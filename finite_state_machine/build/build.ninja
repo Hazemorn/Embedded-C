@@ -46,6 +46,7 @@ build cmake_object_order_depends_target_FSM: phony || .
 
 build CMakeFiles/FSM.dir/src/main.c.o: C_COMPILER__FSM_unscanned_ /Users/mikita/Documents/Embedded/С$ tasks/finite_state_machine/src/main.c || cmake_object_order_depends_target_FSM
   DEP_FILE = CMakeFiles/FSM.dir/src/main.c.o.d
+  FLAGS = -std=gnu11 -Wall -Wextra -Wpedantic
   OBJECT_DIR = CMakeFiles/FSM.dir
   OBJECT_FILE_DIR = CMakeFiles/FSM.dir/src
   TARGET_SUPPORT_DIR = CMakeFiles/FSM.dir

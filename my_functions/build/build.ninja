@@ -46,6 +46,7 @@ build cmake_object_order_depends_target_custom_funcs: phony || .
 
 build CMakeFiles/custom_funcs.dir/src/main.c.o: C_COMPILER__custom_funcs_unscanned_ /Users/mikita/Documents/Embedded/С$ tasks/my_functions/src/main.c || cmake_object_order_depends_target_custom_funcs
   DEP_FILE = CMakeFiles/custom_funcs.dir/src/main.c.o.d
+  FLAGS = -std=gnu11 -Wall -Wextra -Wpedantic
   OBJECT_DIR = CMakeFiles/custom_funcs.dir
   OBJECT_FILE_DIR = CMakeFiles/custom_funcs.dir/src
   TARGET_SUPPORT_DIR = CMakeFiles/custom_funcs.dir
