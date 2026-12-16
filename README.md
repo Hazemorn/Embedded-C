@@ -1,8 +1,12 @@
 # Embedded C Tasks 
+(ENG)
 
 A small collection of standalone C projects that practice common embedded-oriented programming patterns: bit manipulation, UART packet parsing, ring buffers, basic libc-like functions, binary packet packing, and finite state machines.
 
+(RU)
+
 Небольшая коллекция самостоятельных проектов на C, демонстрирующих типовые приёмы embedded-разработки: работа с битами, разбор UART-пакетов, кольцевой буфер, базовые функции в стиле libc, упаковка бинарных пакетов и конечный автомат.
+
 ---
 
 ## English
